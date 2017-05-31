@@ -1,3 +1,5 @@
+### Login to shell
+- mongo -u root -p --authenticationDatabase admin
 ### Shell queries
 - use twitter
 - db.tweets.**count()**
